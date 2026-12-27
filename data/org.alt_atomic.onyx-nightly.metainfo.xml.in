@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="operating-system">
-  <id>org.alt_atomic.Onyx-nightly</id>
+  <id>org.alt_atomic.onyx-nightly</id>
   <name>ALT Atomic Onyx Nightly</name>
   <summary>
     Development builds of the GNOME-based atomic desktop

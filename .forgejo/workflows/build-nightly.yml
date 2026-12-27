@@ -7,7 +7,7 @@ on:
     - .forgejo/workflows/build-nightly-live.yml
     - .forgejo/workflows/publish-stable-release.yml
     - .forgejo/workflows/build-rc.yml
-    - data/org.alt_atomic.Onyx.metainfo.xml.in
+    - data/org.alt_atomic.onyx.metainfo.xml.in
     - 'docs/**'
     branches:
     - 'main'

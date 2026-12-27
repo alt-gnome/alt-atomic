@@ -5,7 +5,7 @@ steps:
   - name: ID names onyx
     run: . /etc/os-release && echo "$ID"
     expect:
-      stdout: "~^org[.]alt_atomic[.]Onyx(-nightly)?$"
+      stdout: "~^org[.]alt_atomic[.]onyx(-nightly)?$"
     on-fail: cat /etc/os-release
 
   - name: VERSION_ID identifies onyx or onyx-nvidia
@@ -18,14 +18,14 @@ steps:
       RELEASE_TYPE: [ development ]
     run: . /etc/os-release && echo "$ID"
     expect:
-      stdout: "~^org[.]alt_atomic[.]Onyx-nightly$"
+      stdout: "~^org[.]alt_atomic[.]onyx-nightly$"
 
   - name: stable ID has no release suffix
     only:
       RELEASE_TYPE: [ stable ]
     run: . /etc/os-release && echo "$ID"
     expect:
-      stdout: "~^org[.]alt_atomic[.]Onyx$"
+      stdout: "~^org[.]alt_atomic[.]onyx$"
 
   - name: VERSION_ID matches IMAGE_VERSION
     run: . /etc/os-release && test "$VERSION_ID" = "$IMAGE_VERSION"

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="operating-system">
-  <id>org.alt_atomic.Onyx</id>
+  <id>org.alt_atomic.onyx</id>
   <name>ALT Atomic Onyx</name>
   <summary>Atomic desktop operating system with GNOME</summary>
   <description>

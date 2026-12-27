@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-11-20 22:18+0300\n"
+"POT-Creation-Date: 2026-12-27 21:26+0300\n"
 "PO-Revision-Date: 2026-11-20 22:22+0300\n"
 "Last-Translator: Vladimir Romanov <rirusha@altlinux.org>\n"
 "Language-Team: Russian\n"
@@ -18,18 +18,18 @@ msgstr ""
 
 #. (itstool) path: component/name
 #. (itstool) path: variant/name
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx.metainfo.xml.in:4
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org/metainfo.xml.in:17
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:4
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:17
 msgid "ALT Atomic Onyx"
 msgstr "ALT Atomic Onyx"
 
 #. (itstool) path: component/summary
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx.metainfo.xml.in:5
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:5
 msgid "Atomic desktop operating system with GNOME"
 msgstr "Атомарная операционная система для рабочего стола с GNOME"
 
 #. (itstool) path: description/p
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx.metainfo.xml.in:7
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:7
 msgid ""
 "ALT Atomic Onyx is a modern, image-based Linux distribution built on ALT "
 "Linux and featuring the GNOME desktop environment."
@@ -38,12 +38,12 @@ msgstr ""
 "рабочего стола GNOME, поставляемый в виде единого образа."
 
 #. (itstool) path: variant/summary
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx.metainfo.xml.in:18
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:18
 msgid "Standard image for everyday desktop use"
 msgstr "Основной образ для повседневных задач"
 
-#. (itstool) path: variant/description
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx.metainfo.xml.in:21
+#. (itstool) path: description/p
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:22
 msgid ""
 "The standard ALT Atomic Onyx image with GNOME, designed for everyday "
 "computing and general-purpose desktop workloads."
@@ -52,17 +52,17 @@ msgstr ""
 "работу и универсальные настольные задачи."
 
 #. (itstool) path: variant/name
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx.metainfo.xml.in:29
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:31
 msgid "ALT Atomic Onyx (NVIDIA)"
 msgstr "ALT Atomic Onyx (NVIDIA)"
 
 #. (itstool) path: variant/summary
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx.metainfo.xml.in:30
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:32
 msgid "Desktop image with integrated proprietary NVIDIA drivers"
 msgstr "Настольный образ со встроенными проприетарными драйверами NVIDIA"
 
-#. (itstool) path: variant/description
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx.metainfo.xml.in:33
+#. (itstool) path: description/p
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:36
 msgid ""
 "ALT Atomic Onyx with preinstalled proprietary NVIDIA graphics drivers, "
 "intended for systems equipped with supported NVIDIA GPUs."
@@ -71,35 +71,35 @@ msgstr ""
 "NVIDIA — для систем с поддерживаемыми видеокартами NVIDIA."
 
 #. (itstool) path: developer/name
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx.metainfo.xml.in:48
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx-nightly.metainfo.xml.in:55
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:52
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:59
 msgid "ALT Atomic Team"
 msgstr "Команда ALT Atomic"
 
 #. (itstool) path: ol/li
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx.metainfo.xml.in:55
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:59
 msgid "Fixed offline installation in live iso."
 msgstr "Исправлена установка через live-образ без подключения к сети."
 
 #. (itstool) path: ol/li
-#: /var/home/rirusha/Projects/Atomic/onyx/data/onyx.metainfo.xml.in:56
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx.metainfo.xml.in:60
 msgid "Fixed session-keeper extension for gnome 51."
 msgstr "Исправлено расширение session-keeper для GNOME 51."
 
 #. (itstool) path: component/name
 #. (itstool) path: variant/name
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx-nightly.metainfo.xml.in:4
-#: /var/home/rirusha/Projects/Atomic/onyx/data/metainfo-nightly.xml.in:24
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:4
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:24
 msgid "ALT Atomic Onyx Nightly"
 msgstr "ALT Atomic Onyx Nightly"
 
 #. (itstool) path: component/summary
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx-nightly.metainfo.xml.in:5
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:5
 msgid "Development builds of the GNOME-based atomic desktop"
 msgstr "Сборки для разработки атомарного рабочего стола на базе GNOME"
 
 #. (itstool) path: description/p
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx-nightly.metainfo.xml.in:9
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:9
 msgid ""
 "ALT Atomic Onyx Nightly provides development builds of ALT Atomic Onyx, an "
 "image-based Linux distribution featuring the GNOME desktop environment."
@@ -109,7 +109,7 @@ msgstr ""
 "виде единого образа."
 
 #. (itstool) path: description/p
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx-nightly.metainfo.xml.in:14
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:14
 msgid ""
 "Nightly builds may contain regressions or incomplete features and are not "
 "recommended for production environments."
@@ -117,22 +117,13 @@ msgstr ""
 "Сборки Nightly могут содержать регрессии и незавершённые функции и не "
 "рекомендуются для повседневной работы."
 
-#. (not itstool) path: description/p
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx-nightly.metainfo.xml.in:61
-msgid ""
-"Continuously updated development builds featuring the latest changes to ALT "
-"Atomic Onyx and its GNOME desktop environment."
-msgstr ""
-"Регулярно обновляемые сборки для разработки с новейшими изменениями ALT "
-"Atomic Onyx и его среды GNOME."
-
 #. (itstool) path: variant/summary
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx-nightly.metainfo.xml.in:25
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:25
 msgid "Latest development image with GNOME"
 msgstr "Актуальный образ для разработки со средой GNOME"
 
-#. (itstool) path: variant/description
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx-nightly.metainfo.xml.in:28
+#. (itstool) path: description/p
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:29
 msgid ""
 "The standard development image of ALT Atomic Onyx, providing early access to "
 "new features, updates, and experimental changes."
@@ -141,17 +132,17 @@ msgstr ""
 "функциям, обновлениям и экспериментальным изменениям."
 
 #. (itstool) path: variant/name
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx-nightly.metainfo.xml.in:36
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:38
 msgid "ALT Atomic Onyx Nightly (NVIDIA)"
 msgstr "ALT Atomic Onyx Nightly (NVIDIA)"
 
 #. (itstool) path: variant/summary
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx-nightly.metainfo.xml.in:37
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:39
 msgid "Development image with integrated NVIDIA drivers"
 msgstr "Образ для разработки со встроенными драйверами NVIDIA"
 
-#. (itstool) path: variant/description
-#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.Onyx-nightly.metainfo.xml.in:40
+#. (itstool) path: description/p
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:43
 msgid ""
 "The development image of ALT Atomic Onyx with preinstalled proprietary "
 "NVIDIA graphics drivers, intended for testing on supported NVIDIA GPUs."
@@ -159,3 +150,12 @@ msgstr ""
 "Образ для разработки ALT Atomic Onyx с предустановленными проприетарными "
 "графическими драйверами NVIDIA — для тестирования на поддерживаемых "
 "видеокартах NVIDIA."
+
+#. (itstool) path: description/p
+#: /var/home/rirusha/Projects/Atomic/onyx/data/org.alt_atomic.onyx-nightly.metainfo.xml.in:65
+msgid ""
+"Continuously updated development builds featuring the latest changes to ALT "
+"Atomic Onyx and its GNOME desktop environment."
+msgstr ""
+"Регулярно обновляемые сборки для разработки с новейшими изменениями ALT "
+"Atomic Onyx и его среды GNOME."
