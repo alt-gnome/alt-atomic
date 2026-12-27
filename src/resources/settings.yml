@@ -6,7 +6,7 @@ modules:
       target: /var/lib/openvpn/dev/urandom
       to: /dev/urandom
       replace: true
-  
+
   - name: Control things
     type: shell
     body:
@@ -24,6 +24,11 @@ modules:
       command: |
         glib-compile-schemas /usr/share/glib-2.0/schemas
         dconf update
+
+  - name: Add flathub repo
+    type: shell
+    body:
+      command: flatpak remote-add --if-not-exists alt-hub-community https://alt-hub.altlinux.team/doc/repos/alt-hub-community.flatpakrepo
 
   - name: Mask not available openh264 flatpak package
     type: shell
