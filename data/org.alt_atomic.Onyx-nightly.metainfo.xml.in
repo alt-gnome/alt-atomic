@@ -26,9 +26,11 @@
         Latest development image with GNOME
       </summary>
       <description>
-        The standard development image of ALT Atomic
-        Onyx, providing early access to new features,
-        updates, and experimental changes.
+        <p>
+          The standard development image of ALT Atomic
+          Onyx, providing early access to new features,
+          updates, and experimental changes.
+        </p>
       </description>
     </variant>
     <variant>
@@ -38,9 +40,11 @@
         Development image with integrated NVIDIA drivers
       </summary>
       <description>
-        The development image of ALT Atomic Onyx with
-        preinstalled proprietary NVIDIA graphics drivers,
-        intended for testing on supported NVIDIA GPUs.
+        <p>
+          The development image of ALT Atomic Onyx with
+          preinstalled proprietary NVIDIA graphics drivers,
+          intended for testing on supported NVIDIA GPUs.
+        </p>
       </description>
     </variant>
   </x-variants>

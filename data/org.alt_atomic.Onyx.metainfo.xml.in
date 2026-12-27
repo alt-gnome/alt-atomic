@@ -19,9 +19,11 @@
         Standard image for everyday desktop use
       </summary>
       <description>
-        The standard ALT Atomic Onyx image with GNOME,
-        designed for everyday computing and general-purpose
-        desktop workloads.
+        <p>
+          The standard ALT Atomic Onyx image with GNOME,
+          designed for everyday computing and general-purpose
+          desktop workloads.
+        </p>
       </description>
     </variant>
     <variant>
@@ -31,9 +33,11 @@
         Desktop image with integrated proprietary NVIDIA drivers
       </summary>
       <description>
-        ALT Atomic Onyx with preinstalled proprietary
-        NVIDIA graphics drivers, intended for systems
-        equipped with supported NVIDIA GPUs.
+        <p>
+          ALT Atomic Onyx with preinstalled proprietary
+          NVIDIA graphics drivers, intended for systems
+          equipped with supported NVIDIA GPUs.
+        </p>
       </description>
     </variant>
   </x-variants>
