@@ -2,9 +2,7 @@
 <component type="operating-system">
   <id>org.alt_atomic.onyx-nightly</id>
   <name>ALT Atomic Onyx Nightly</name>
-  <summary>
-    Development builds of the GNOME-based atomic desktop
-  </summary>
+  <summary>Development builds of the GNOME-based atomic desktop</summary>
   <description>
     <p>
       ALT Atomic Onyx Nightly provides development builds
@@ -22,9 +20,7 @@
     <variant>
       <image>altlinux.space/alt-atomic/onyx/nightly:latest</image>
       <name>ALT Atomic Onyx Nightly</name>
-      <summary>
-        Latest development image with GNOME
-      </summary>
+      <summary>Latest development image with GNOME</summary>
       <description>
         <p>
           The standard development image of ALT Atomic
@@ -36,9 +32,7 @@
     <variant>
       <image>altlinux.space/alt-atomic/onyx-nvidia/nightly:latest</image>
       <name>ALT Atomic Onyx Nightly (NVIDIA)</name>
-      <summary>
-        Development image with integrated NVIDIA drivers
-      </summary>
+      <summary>Development image with integrated NVIDIA drivers</summary>
       <description>
         <p>
           The development image of ALT Atomic Onyx with

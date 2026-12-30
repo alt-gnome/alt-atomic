@@ -15,9 +15,7 @@
     <variant>
       <image>altlinux.space/alt-atomic/onyx/stable:latest</image>
       <name>ALT Atomic Onyx</name>
-      <summary>
-        Standard image for everyday desktop use
-      </summary>
+      <summary>Standard image for everyday desktop use</summary>
       <description>
         <p>
           The standard ALT Atomic Onyx image with GNOME,
@@ -29,9 +27,7 @@
     <variant>
       <image>altlinux.space/alt-atomic/onyx-nvidia/stable:latest</image>
       <name>ALT Atomic Onyx (NVIDIA)</name>
-      <summary>
-        Desktop image with integrated proprietary NVIDIA drivers
-      </summary>
+      <summary>Desktop image with integrated proprietary NVIDIA drivers</summary>
       <description>
         <p>
           ALT Atomic Onyx with preinstalled proprietary
