@@ -127,6 +127,7 @@ modules:
         - firefox
 
         # ALT
+        - appstream-data-atomic
         - capsule
         - foldy
         - hashsum
